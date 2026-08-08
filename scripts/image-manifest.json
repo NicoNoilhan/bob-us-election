@@ -18,5 +18,11 @@
   {"filename": "ch3-ballot-booth.jpg", "query": "voting booth polling station"},
   {"filename": "ch3-mail-envelope.jpg", "query": "mail envelope letter"},
   {"filename": "ch3-voted-sticker.jpg", "query": "i voted sticker"},
-  {"filename": "ch3-results-board.jpg", "query": "news studio screens data"}
+  {"filename": "ch3-results-board.jpg", "query": "news studio screens data"},
+  {"filename": "ch4-capitol.jpg", "query": "us capitol building washington"},
+  {"filename": "ch4-dc-building.jpg", "query": "washington monument obelisk"},
+  {"filename": "ch4-meeting-room.jpg", "query": "formal meeting room wood paneling"},
+  {"filename": "ch4-results-graphic.jpg", "query": "digital world map data screen technology"},
+  {"filename": "ch4-supreme-court.jpg", "query": "supreme court building columns"},
+  {"filename": "ch4-parchment.jpg", "query": "old parchment document"}
 ]
