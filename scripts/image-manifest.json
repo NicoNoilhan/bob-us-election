@@ -24,5 +24,11 @@
   {"filename": "ch4-meeting-room.jpg", "query": "formal meeting room wood paneling"},
   {"filename": "ch4-results-graphic.jpg", "query": "digital world map data screen technology"},
   {"filename": "ch4-supreme-court.jpg", "query": "supreme court building columns"},
-  {"filename": "ch4-parchment.jpg", "query": "old parchment document"}
+  {"filename": "ch4-parchment.jpg", "query": "old parchment document"},
+  {"filename": "ch5-congress.jpg", "query": "congress chamber capitol interior"},
+  {"filename": "ch5-gavel.jpg", "query": "judge gavel wooden desk"},
+  {"filename": "ch5-inauguration.jpg", "query": "us capitol building dome steps"},
+  {"filename": "ch5-white-house.jpg", "query": "white house washington exterior"},
+  {"filename": "ch5-flag-handshake.jpg", "query": "american flag handshake"},
+  {"filename": "ch5-capitol-sunset.jpg", "query": "capitol building silhouette sunset"}
 ]
