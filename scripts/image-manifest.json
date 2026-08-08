@@ -1,1 +1,10 @@
-[]
+[
+  {"filename": "ch1-badge.jpg", "query": "press badge newsroom desk"},
+  {"filename": "ch1-rally.jpg", "query": "political rally crowd flags"},
+  {"filename": "ch1-constitution.jpg", "query": "united states constitution document"},
+  {"filename": "ch1-voting-line.jpg", "query": "voters line polling place"},
+  {"filename": "ch1-winter-town.jpg", "query": "snowy small town winter street"},
+  {"filename": "ch1-convention.jpg", "query": "convention crowd confetti celebration"},
+  {"filename": "ch1-handshake.jpg", "query": "two people handshake stage"},
+  {"filename": "ch1-road-sunset.jpg", "query": "open road sunset travel"}
+]

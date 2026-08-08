@@ -1,0 +1,8 @@
+- ch1-badge.jpg: photo by Markus Winkler on Pexels (https://www.pexels.com/photo/green-typewriter-with-white-paper-4106707/)
+- ch1-rally.jpg: photo by Romina Ordóñez on Pexels (https://www.pexels.com/photo/group-of-people-on-street-1586034/)
+- ch1-constitution.jpg: photo by Tara Winstead on Pexels (https://www.pexels.com/photo/document-with-ribbon-on-confederates-banner-8850753/)
+- ch1-voting-line.jpg: photo by Edmond Dantès on Pexels (https://www.pexels.com/photo/people-inside-the-voting-precint-7103148/)
+- ch1-winter-town.jpg: photo by Tom Fisk on Pexels (https://www.pexels.com/photo/aerial-view-of-a-street-in-winter-20766111/)
+- ch1-convention.jpg: photo by Akaaljotsingh Anandpuria on Pexels (https://www.pexels.com/photo/people-celebrating-outside-a-mosque-with-confetti-14890717/)
+- ch1-handshake.jpg: photo by Bia Limova on Pexels (https://www.pexels.com/photo/professional-handshake-in-business-meeting-33175650/)
+- ch1-road-sunset.jpg: photo by SERHAT  TUĞ on Pexels (https://www.pexels.com/photo/road-in-between-lampposts-and-utility-poles-14815134/)
