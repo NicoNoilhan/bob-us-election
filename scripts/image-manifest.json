@@ -6,5 +6,12 @@
   {"filename": "ch1-winter-town.jpg", "query": "snowy small town winter street"},
   {"filename": "ch1-convention.jpg", "query": "convention crowd confetti celebration"},
   {"filename": "ch1-handshake.jpg", "query": "two people handshake stage"},
-  {"filename": "ch1-road-sunset.jpg", "query": "open road sunset travel"}
+  {"filename": "ch1-road-sunset.jpg", "query": "open road sunset travel"},
+  {"filename": "ch2-tv-static.jpg", "query": "television static screen"},
+  {"filename": "ch2-canvassing.jpg", "query": "campaign volunteers door to door"},
+  {"filename": "ch2-debate.jpg", "query": "debate podium microphone stage"},
+  {"filename": "ch2-money.jpg", "query": "money dollars stack"},
+  {"filename": "ch2-newspaper.jpg", "query": "person reading newspaper"},
+  {"filename": "ch2-protest-signs.jpg", "query": "protest signs crowd"},
+  {"filename": "ch2-election-night.jpg", "query": "election night crowd cheering"}
 ]
