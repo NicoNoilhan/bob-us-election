@@ -48,7 +48,11 @@ Five chapters, each its own page, navigable like Ponpon Mania's `/chapters` list
 /assets/images/*.jpg                 — curated Pexels photos, downloaded and credited
 /assets/css/style.css                — shared styles (panels, footnotes, progress bar, nav)
 /assets/js/reader.js                 — scroll-reveal + progress bar + chapter nav
+/scripts/fetch_images.py            — downloads curated Pexels photos from a manifest (API key via env var only, never committed)
+/scripts/image-manifest.json        — {filename, query} list consumed by fetch_images.py
+/scripts/validate_chapter.py        — structural validator (panel count, footnote/marker consistency, image files present)
 /docs/superpowers/specs/2026-08-08-bob-us-election-design.md  — this file
+/docs/superpowers/plans/2026-08-08-bob-us-election-implementation.md  — implementation plan
 /README.md
 ```
 
