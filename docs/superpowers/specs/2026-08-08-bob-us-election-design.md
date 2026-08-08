@@ -8,15 +8,21 @@ Nicolas wants an educational webcomic starring Bob (the mascot from anglaisb2.co
 
 **"Bob's Campaign Trail"** — Bob is mistakenly issued a press badge as a rookie election correspondent and has to figure out, live, how an American becomes President — explaining each stage to the reader as he goes. Running gags: his nervousness, his running commentary to the camera (breaking the fourth wall), and his campaign-trail survival kit (coffee/donuts as "fuel"). This narrative frame carries the factual content without becoming a dry lecture.
 
+## Content grounding
+
+Nicolas is the teacher of the 1ère AMC class this is built for, and his Google Drive holds his actual teaching materials on the US election unit (booklet, PPT, iCivics "Students Power Elections" pack, a Linguahouse worksheet on the Electoral College, and — most importantly — his "Final test US Elections 2024" assessment). A research pass over these files produced a chapter-by-chapter brief of exact facts, vocabulary, and tested content; the full brief is not duplicated here but should be re-derived (re-search his Drive for the same file set — see file names in the chapter notes below) before writing each chapter's script, so the comic reuses his students' existing vocabulary and stays aligned with what's actually assessed.
+
+Decision on scope: keep 5 chapters, and make each an **enriched** version — i.e., include everything from Nicolas's own materials (so it stays 100% aligned with his class and final test) PLUS additional real-world depth his materials don't cover (PACs/Super PACs mechanics, faithless electors, the 2000 election as a second popular-vote/electoral-vote-split example, the 22nd Amendment named explicitly, Iowa/New Hampshire as first-in-the-nation contests). The comic is allowed to teach more than the minimum his materials cover.
+
 ## Chapters (content scope)
 
 Five chapters, each its own page, navigable like Ponpon Mania's `/chapters` list:
 
-1. **The Race Begins** — political parties, declaring candidacy, primaries vs. caucuses, early states (Iowa, New Hampshire), delegates, national conventions and the nominee.
-2. **Money & Media** — campaign financing, PACs and Super PACs, televised debates, campaign advertising, why campaigns focus on swing states.
-3. **Election Day** — voter registration, who is eligible to vote, ballots, early voting and mail-in voting, the popular vote counted state by state.
-4. **The Electoral College** — how electoral votes are allocated per state, the 270-vote threshold, winner-take-all vs. Maine/Nebraska's proportional method, the 2000 and 2016 elections (popular-vote loser wins presidency).
-5. **The Winner Takes Office** — faithless electors, Congress certifying the vote, Inauguration Day, the 22nd Amendment (two-term limit), the peaceful transfer of power.
+1. **The Race Begins** — political parties (Democrats/donkey, Republicans/elephant), candidacy requirements (natural-born citizen, 35+, 14-year US residency — Article 2 §1), primaries vs. caucuses in each of the 50 states, *enriched:* Iowa/New Hampshire as first-in-the-nation contests, delegates, national conventions, the nominee + running mate ("the ticket"), the party platform. Reuse his exact vocabulary: caucus, delegate, primary, nominee/nomination (false-friend teaching point already used with his students), running mate, ticket, platform, incumbent, term of office.
+2. **Money & Media** — swing/battleground/purple states (red vs. blue baseline), campaign staffing and spending, debate history (Lincoln-era origins, televised since 1976), *enriched:* PAC/Super PAC mechanics and campaign finance basics (only a passing mention in his materials — needs outside sourcing). Also weave in his media-literacy vocabulary (bias, clickbait, fake news, misinformation, propaganda) since it's part of his unit even if framed there as audience-side rather than campaign-side.
+3. **Election Day** — voter registration (varies by state, proof of residency + proof of identity, same-day vs. 30-day-prior rules), eligibility (18+, exceptions, the 5 US territories that can't vote for president), ballots (candidates + ballot measures: initiative vs. referendum), voting methods (in-person, absentee/mail, all-mail states), Election Day date (first Tuesday after the first Monday of November). Reuse his vocabulary: proof of residency/identity, absentee ballot, polling station, ballot measure, initiative, referendum.
+4. **The Electoral College** — electors (1 per Senator+Representative, 538 total, 270 to win), winner-take-all vs. Maine/Nebraska's proportional exception, the 2016 split (Clinton +3M popular votes, Trump wins 304-227) — his materials' primary worked example — *enriched:* the 2000 election (Bush v. Gore) as a second historical example. This chapter has the richest existing source material (a near-turnkey Linguahouse worksheet); lean on it directly, including its discussion-question register ("is this system fair?", "how could it be reformed?") for tone calibration.
+5. **The Winner Takes Office** — Congress confirms the result in January, Inauguration Day on January 20th, the two-term limit (tested fact in his final exam), *enriched:* naming the 22nd Amendment explicitly, faithless electors (absent from his materials entirely), and the peaceful transfer of power as an explicit civic theme (implicit but unelaborated in his sources).
 
 ## Visual & interaction system
 
@@ -48,7 +54,9 @@ Five chapters, each its own page, navigable like Ponpon Mania's `/chapters` list
 
 ## Content production plan
 
-For each chapter: write the factual script first (accurate, exam-relevant AMC content), then break it into panel-sized beats, then source/curate one Pexels photo per beat, then write Bob's in-character narration/reactions per panel, then identify which terms need a footnote and write the French gloss.
+For each chapter: re-derive the relevant slice of Nicolas's Drive research brief (or re-search his Drive directly), write the factual script first (his class content + the agreed "enriched" additions), then break it into panel-sized beats, then source/curate one Pexels photo per beat, then write Bob's in-character narration/reactions per panel using his students' existing vocabulary where applicable, then identify which terms need a footnote (his class vocabulary + any enriched terms his students haven't seen) and write the French gloss.
+
+Out of scope for this comic (present in his Drive materials but not part of the 5 chapters — noted so they aren't mistakenly folded in): the State of the Union address, Congress/legislative-branch basics, civic engagement beyond voting (protesting, campaign volunteering), general media-literacy-as-citizen-skill content, and policy "hot topics" (abortion, immigration, etc.) as standalone issues.
 
 ## Verification
 
