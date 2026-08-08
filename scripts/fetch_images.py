@@ -38,7 +38,7 @@ def main():
 
     os.makedirs(IMAGES_DIR, exist_ok=True)
     manifest = json.load(open(MANIFEST_PATH, encoding="utf-8"))
-    credits_lines = []
+    credits_path = os.path.join(IMAGES_DIR, "CREDITS.md")
     for entry in manifest:
         filename = entry["filename"]
         dest = os.path.join(IMAGES_DIR, filename)
@@ -47,12 +47,9 @@ def main():
             continue
         src_url, photographer, page_url = search_pexels(entry["query"], api_key)
         urllib.request.urlretrieve(src_url, dest)
-        credits_lines.append(f"- {filename}: photo by {photographer} on Pexels ({page_url})")
+        with open(credits_path, "a", encoding="utf-8") as f:
+            f.write(f"- {filename}: photo by {photographer} on Pexels ({page_url})\n")
         print(f"OK: {filename} <- {entry['query']!r} (photographer: {photographer})")
-
-    if credits_lines:
-        with open(os.path.join(IMAGES_DIR, "CREDITS.md"), "a", encoding="utf-8") as f:
-            f.write("\n".join(credits_lines) + "\n")
 
 
 if __name__ == "__main__":
