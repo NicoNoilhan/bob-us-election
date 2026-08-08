@@ -11,5 +11,5 @@
 - ch2-debate.jpg: photo by Nacho Gomez on Pexels (https://www.pexels.com/photo/empty-conference-room-with-podium-and-chairs-37012314/)
 - ch2-money.jpg: photo by crazy motions on Pexels (https://www.pexels.com/photo/3d-render-of-paper-bills-and-coins-12198529/)
 - ch2-newspaper.jpg: photo by Rabia Hanım on Pexels (https://www.pexels.com/photo/faceless-person-reading-newspaper-on-grass-lawn-4578774/)
-- ch2-protest-signs.jpg: photo by Markus Spiske on Pexels (https://www.pexels.com/photo/people-doing-a-protest-11622840/)
+- ch2-protest-signs.jpg: photo by Tara Winstead on Pexels (https://www.pexels.com/photo/low-angle-shot-of-a-signage-under-blue-background-8849323/)
 - ch2-election-night.jpg: photo by Andrew Taylor on Pexels (https://www.pexels.com/photo/people-protesting-on-street-4058956/)
