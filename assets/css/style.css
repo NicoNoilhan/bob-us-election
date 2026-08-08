@@ -148,7 +148,7 @@ main {
   padding-top: 8px;
 }
 
-.panel-footnotes ol { margin: 0; padding-left: 18px; }
+.panel-footnotes ol { list-style: none; margin: 0; padding-left: 0; }
 
 .chapter-nav {
   max-width: 640px;
