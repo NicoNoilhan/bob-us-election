@@ -27,6 +27,26 @@ BAD_HTML_MISSING_FOOTNOTE = """
 
 BAD_HTML_NO_PANELS = "<html><body><p>Nothing here</p></body></html>"
 
+BAD_HTML_MISSING_IMAGE = """
+<html><body>
+<section class="panel">
+  <figure class="panel-frame"><img src="../assets/images/nonexistent.jpg" alt="missing"></figure>
+  <div class="speech-bubble"><p>Hello<sup class="fn-marker" data-fn="1">*</sup></p></div>
+  <aside class="panel-footnotes"><ol><li id="fn-1">Note text</li></ol></aside>
+</section>
+</body></html>
+"""
+
+BAD_HTML_ORPHAN_FOOTNOTE = """
+<html><body>
+<section class="panel">
+  <figure class="panel-frame"><img src="../assets/images/test.jpg" alt="test"></figure>
+  <div class="speech-bubble"><p>Hello</p></div>
+  <aside class="panel-footnotes"><ol><li id="fn-1">Orphan note</li></ol></aside>
+</section>
+</body></html>
+"""
+
 
 def with_temp_html(content, fn):
     with tempfile.TemporaryDirectory() as d:
@@ -64,9 +84,23 @@ def test_missing_file_fails():
     print("PASS: test_missing_file_fails")
 
 
+def test_missing_image_fails():
+    errors = with_temp_html(BAD_HTML_MISSING_IMAGE, validate)
+    assert any("Missing image file" in e for e in errors), f"Expected missing-image error, got {errors}"
+    print("PASS: test_missing_image_fails")
+
+
+def test_orphan_footnote_fails():
+    errors = with_temp_html(BAD_HTML_ORPHAN_FOOTNOTE, validate)
+    assert any("no matching marker" in e for e in errors), f"Expected orphan-footnote error, got {errors}"
+    print("PASS: test_orphan_footnote_fails")
+
+
 if __name__ == "__main__":
     test_good_html_passes()
     test_missing_footnote_fails()
     test_no_panels_fails()
     test_missing_file_fails()
+    test_missing_image_fails()
+    test_orphan_footnote_fails()
     print("All tests passed.")

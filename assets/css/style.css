@@ -6,6 +6,11 @@
   --ink: #171717;
 }
 
+.chapter-page {
+  background: var(--paper);
+  color: var(--ink);
+}
+
 * { box-sizing: border-box; }
 
 html, body {
