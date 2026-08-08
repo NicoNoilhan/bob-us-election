@@ -13,3 +13,8 @@
 - ch2-newspaper.jpg: photo by Rabia Hanım on Pexels (https://www.pexels.com/photo/faceless-person-reading-newspaper-on-grass-lawn-4578774/)
 - ch2-protest-signs.jpg: photo by Tara Winstead on Pexels (https://www.pexels.com/photo/low-angle-shot-of-a-signage-under-blue-background-8849323/)
 - ch2-election-night.jpg: photo by Andrew Taylor on Pexels (https://www.pexels.com/photo/people-protesting-on-street-4058956/)
+- ch3-ballot-booth.jpg: photo by Edmond Dantès on Pexels (https://www.pexels.com/photo/clear-drinking-glass-on-the-table-7103096/)
+- ch3-mail-envelope.jpg: photo by Pixabay on Pexels (https://www.pexels.com/photo/high-angle-view-of-paper-against-white-background-248537/)
+- ch3-voted-sticker.jpg: photo by Element5 Digital on Pexels (https://www.pexels.com/photo/i-voted-sticker-spool-on-white-surface-1550336/)
+- ch3-results-board.jpg: photo by Samon Yu on Pexels (https://www.pexels.com/photo/a-man-looking-at-multiple-monitors-11783119/)
+- ch3-registration.jpg: photo by Pixabay on Pexels (https://www.pexels.com/photo/person-signing-in-documentation-paper-48148/)

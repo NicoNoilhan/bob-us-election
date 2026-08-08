@@ -13,5 +13,10 @@
   {"filename": "ch2-money.jpg", "query": "money dollars stack"},
   {"filename": "ch2-newspaper.jpg", "query": "person reading newspaper"},
   {"filename": "ch2-protest-signs.jpg", "query": "political campaign yard sign grass"},
-  {"filename": "ch2-election-night.jpg", "query": "election night crowd cheering"}
+  {"filename": "ch2-election-night.jpg", "query": "election night crowd cheering"},
+  {"filename": "ch3-registration.jpg", "query": "signing document close up pen hand"},
+  {"filename": "ch3-ballot-booth.jpg", "query": "voting booth polling station"},
+  {"filename": "ch3-mail-envelope.jpg", "query": "mail envelope letter"},
+  {"filename": "ch3-voted-sticker.jpg", "query": "i voted sticker"},
+  {"filename": "ch3-results-board.jpg", "query": "news studio screens data"}
 ]
