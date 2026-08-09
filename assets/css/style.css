@@ -236,3 +236,24 @@ main {
 
 .cover-card h2 { margin: 0 0 4px; font-size: 1.1rem; color: var(--navy); }
 .cover-card p { margin: 0; font-size: 0.9rem; color: #555; }
+
+.site-footer {
+  max-width: 640px;
+  margin: 8px auto 0;
+  padding: 16px 24px 32px;
+  text-align: center;
+  border-top: 1px solid rgba(2, 27, 85, 0.1);
+}
+
+.site-footer p {
+  margin: 12px 0 0;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.site-footer a {
+  color: #888;
+  text-decoration: underline;
+}
+
+.site-footer a:hover { color: var(--navy); }
